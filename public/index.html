@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>兴中杀v2.0</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <h1>兴中杀v2.0</h1>
+          <p id="connection">正在连接...</p>
+        </div>
+        <div class="room-code" id="roomCode">未入房</div>
+      </header>
+
+      <section class="panel lobby">
+        <div class="form-grid">
+          <label>
+            昵称
+            <input id="nameInput" maxlength="12" placeholder="输入昵称" />
+          </label>
+          <label>
+            房间码
+            <input id="codeInput" maxlength="6" placeholder="加入时填写" />
+          </label>
+        </div>
+        <div class="actions">
+          <button id="createBtn">创建房间</button>
+          <button id="joinBtn">加入房间</button>
+          <button id="readyBtn" disabled>准备</button>
+        </div>
+      </section>
+
+      <section class="hero-grid" id="heroesPanel"></section>
+
+      <section class="battle-layout">
+        <section class="board">
+          <div class="status-row">
+            <div id="statusLine">创建或加入房间后开始。</div>
+            <div class="pile-row">
+              <span>牌堆 <strong id="deckCount">0</strong></span>
+              <span>弃牌 <strong id="discardCount">0</strong></span>
+            </div>
+          </div>
+          <div class="players-grid" id="playersPanel"></div>
+        </section>
+
+        <aside class="side-panel">
+          <h2>操作</h2>
+          <label>
+            目标
+            <select id="targetSelect"></select>
+          </label>
+          <div class="actions stack">
+            <button id="passBtn" disabled>放弃/不响应</button>
+            <button id="endTurnBtn" disabled>结束回合</button>
+          </div>
+          <div class="hint" id="hintText">点击手牌即可使用或响应。</div>
+        </aside>
+      </section>
+
+      <section class="hand-zone">
+        <h2>手牌</h2>
+        <div class="card-detail" id="cardDetail">点击一张手牌查看效果。</div>
+        <div class="hand" id="handPanel"></div>
+      </section>
+
+      <section class="panel log-panel">
+        <h2>牌局记录</h2>
+        <ol id="logPanel"></ol>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

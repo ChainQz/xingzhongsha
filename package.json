@@ -1,0 +1,12 @@
+{
+  "name": "xingzhong-sha-v2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "兴中杀 v2.0 2v2 网页版",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
